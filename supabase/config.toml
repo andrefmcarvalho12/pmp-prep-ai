@@ -2,13 +2,45 @@
 # After `supabase link --project-ref <ref>`, deploy with:
 #   supabase db push
 #   supabase functions deploy create-checkout-session create-portal-session stripe-webhook
+#   supabase config push        # applies the [auth] block below (providers, URLs)
 
 project_id = "pmp-prep-ai"
 
 [auth]
-# Anonymous sign-ins power the instant free test (enable in dashboard too:
-# Authentication → Providers → Anonymous).
+# The SPA lives at a Pages sub-path; site_url is used for email links and as
+# the default OAuth return target. additional_redirect_urls must list every
+# origin the app calls signInWithOAuth from (prod + local dev).
+site_url = "https://andrefmcarvalho12.github.io/pmp-prep-ai/"
+additional_redirect_urls = [
+  "https://andrefmcarvalho12.github.io/pmp-prep-ai/",
+  "http://localhost:5173",
+  "http://localhost:5173/"
+]
+# Anonymous sign-ins power the instant free test.
 enable_anonymous_sign_ins = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+# Throttle confirmation/recovery email resends (CLI default of 1s is too loose).
+max_frequency = "60s"
+
+# Storage: pin the Pro-only features off so `config push` succeeds on the free
+# tier (the CLI default enables vector buckets, which 402s otherwise).
+[storage.vector]
+enabled = false
+
+[storage.analytics]
+enabled = false
+
+# Google OAuth. The secret is read from an env var at `config push` time so it
+# never lands in the repo; the client_id is not sensitive but is kept in env
+# too for symmetry. Set both before pushing:
+#   GOTRUE_EXTERNAL_GOOGLE_CLIENT_ID / _SECRET
+[auth.external.google]
+enabled = true
+client_id = "env(GOTRUE_EXTERNAL_GOOGLE_CLIENT_ID)"
+secret = "env(GOTRUE_EXTERNAL_GOOGLE_SECRET)"
 
 [functions.create-checkout-session]
 verify_jwt = true
