@@ -1,0 +1,14 @@
+# GitLab Pages deployment — publishes on every push to the default branch.
+# Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY as CI/CD variables
+# (Settings → CI/CD → Variables); Vite reads them from the environment.
+pages:
+  image: node:20
+  script:
+    - npm install --no-audit --no-fund
+    - npm run build
+    - rm -rf public && mv dist public
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

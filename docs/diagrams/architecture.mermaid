@@ -1,0 +1,38 @@
+flowchart TD
+    main["main.jsx<br/>AuthProvider wrap"] --> App["App.jsx<br/>view state · theme · test lifecycle<br/>checkout returns · pending-attempt restore"]
+    App --> Header["Header<br/>auth state · account menu"]
+    App --> Footer
+    App --> Toast
+    App --> Home
+    App --> Setup["Setup<br/>free vs premium gating"]
+    App --> Test
+    App --> Results["Results<br/>signup gate for anonymous"]
+    App --> AuthV["Auth view"]
+    App --> Pricing
+    App --> Account["Account<br/>subscription · history"]
+    App --> About
+    App --> Contact
+
+    Test -->|"recordFor(q, sel, rev, time)"| score["lib/score.js"]
+    Results -->|"computeScore()<br/>breakdownByKnowledgeArea()"| score
+    App -->|"shuffle()"| bank["lib/bank.js"]
+    bank --> data[("data/questions.json<br/>seed source · offline fallback")]
+    bank --> ls[("localStorage<br/>theme · pending attempt")]
+
+    subgraph client_libs ["auth + data layer"]
+      auth["lib/auth.jsx<br/>session · isPremium · anonymous linking"]
+      api["lib/api.js<br/>fetchQuestions · saveAttempt · history"]
+    end
+    Header & Setup & Results & AuthV & Pricing & Account --> auth
+    App & Results & Account --> api
+
+    subgraph supabase ["Supabase"]
+      sbauth["Auth<br/>email · Google · anonymous"]
+      pg[("Postgres + RLS<br/>questions · attempts · attempt_answers<br/>profiles · subscriptions · billing_customers<br/>analytics views")]
+      fns["Edge Functions<br/>create-checkout-session<br/>create-portal-session<br/>stripe-webhook"]
+    end
+    auth --> sbauth
+    api --> pg
+    Pricing & Account -->|invoke| fns
+    fns <--> stripe["Stripe<br/>Checkout · Billing Portal · webhooks"]
+    fns -->|"service-role upsert"| pg

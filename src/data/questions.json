@@ -1,0 +1,782 @@
+[
+  {
+    "question": "Which document formally authorizes a project and gives the project manager the authority to apply organizational resources to project activities?",
+    "options": [
+      "The project management plan",
+      "The project charter",
+      "The business case",
+      "The benefits management plan"
+    ],
+    "answer": 1,
+    "explanation": "The project charter, typically issued by the sponsor, formally authorizes the project and names the project manager. The business case justifies the investment but does not authorize work.",
+    "knowledgeArea": "Integration",
+    "processGroup": "Initiating"
+  },
+  {
+    "question": "A change request has just been approved by the change control board (CCB). What should the project manager do NEXT?",
+    "options": [
+      "Update the change log and implement the approved change",
+      "Ask the sponsor to confirm the CCB decision",
+      "Re-baseline the entire project management plan",
+      "Inform the customer that scope is now frozen"
+    ],
+    "answer": 0,
+    "explanation": "Once a change is approved, the project manager updates the change log, implements the change, and communicates the outcome to affected stakeholders.",
+    "knowledgeArea": "Integration",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "When should lessons learned be collected and recorded in the lessons learned register?",
+    "options": [
+      "During project closing only",
+      "At the end of each phase only",
+      "Throughout the entire project",
+      "Only after a major issue occurs"
+    ],
+    "answer": 2,
+    "explanation": "Lessons learned are captured continuously throughout the project so improvements can be applied immediately, not just archived at the end.",
+    "knowledgeArea": "Integration",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Which document describes how the project will be executed, monitored and controlled, and closed?",
+    "options": [
+      "The project charter",
+      "The work breakdown structure",
+      "The project management plan",
+      "The requirements documentation"
+    ],
+    "answer": 2,
+    "explanation": "The project management plan integrates all subsidiary plans and baselines and defines how the project is executed, monitored and controlled, and closed.",
+    "knowledgeArea": "Integration",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Which business document explains why the project is worth the required investment and is used to evaluate expected economic benefits?",
+    "options": [
+      "The project charter",
+      "The business case",
+      "The cost baseline",
+      "The scope statement"
+    ],
+    "answer": 1,
+    "explanation": "The business case provides the economic justification for the project and is a key input to developing the project charter.",
+    "knowledgeArea": "Integration",
+    "processGroup": "Initiating"
+  },
+  {
+    "question": "A project manager discovers that two developers implemented a feature requested directly by a stakeholder without any assessment or approval. This indicates a failure of which process?",
+    "options": [
+      "Validate Scope",
+      "Direct and Manage Project Work",
+      "Perform Integrated Change Control",
+      "Monitor Communications"
+    ],
+    "answer": 2,
+    "explanation": "All change requests must be assessed and approved or rejected through Perform Integrated Change Control before being implemented.",
+    "knowledgeArea": "Integration",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "The lowest level of the work breakdown structure (WBS), where cost and duration can be estimated and managed, is called a:",
+    "options": [
+      "Planning package",
+      "Work package",
+      "Control account",
+      "Milestone"
+    ],
+    "answer": 1,
+    "explanation": "The work package is the lowest level of the WBS. Work packages can be scheduled, estimated, monitored, and controlled.",
+    "knowledgeArea": "Scope",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "The team adds an extra report to a deliverable because \"it was easy to add,\" even though the customer never asked for it. This is an example of:",
+    "options": [
+      "Scope creep",
+      "Gold plating",
+      "Progressive elaboration",
+      "Rolling wave planning"
+    ],
+    "answer": 1,
+    "explanation": "Gold plating is giving the customer extras they did not request. Scope creep is uncontrolled scope growth driven by stakeholder requests without change control.",
+    "knowledgeArea": "Scope",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Which process is primarily concerned with obtaining the customer's formal acceptance of completed project deliverables?",
+    "options": [
+      "Control Quality",
+      "Close Project or Phase",
+      "Validate Scope",
+      "Control Scope"
+    ],
+    "answer": 2,
+    "explanation": "Validate Scope formalizes acceptance of completed deliverables by the customer or sponsor. Control Quality checks correctness before the deliverables go to the customer.",
+    "knowledgeArea": "Scope",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Which document links product requirements from their origin to the deliverables that satisfy them?",
+    "options": [
+      "The requirements traceability matrix",
+      "The WBS dictionary",
+      "The scope management plan",
+      "The assumption log"
+    ],
+    "answer": 0,
+    "explanation": "The requirements traceability matrix traces each requirement from its source through design and delivery, ensuring nothing is lost or added without control.",
+    "knowledgeArea": "Scope",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "The features and functions that characterize the product are the ______, while the work performed to deliver the product is the ______.",
+    "options": [
+      "project scope; product scope",
+      "product scope; project scope",
+      "scope baseline; scope statement",
+      "deliverable; requirement"
+    ],
+    "answer": 1,
+    "explanation": "Product scope = features and functions of the product. Project scope = the work that must be performed to deliver it.",
+    "knowledgeArea": "Scope",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Which components make up the scope baseline?",
+    "options": [
+      "Scope statement, WBS, and WBS dictionary",
+      "Scope statement, requirements documentation, and charter",
+      "WBS, schedule, and budget",
+      "Scope management plan and requirements management plan"
+    ],
+    "answer": 0,
+    "explanation": "The scope baseline is the approved project scope statement, the WBS, and the WBS dictionary.",
+    "knowledgeArea": "Scope",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "The critical path in a project network diagram is BEST described as:",
+    "options": [
+      "The path with the most activities",
+      "The shortest path through the network",
+      "The longest path, which determines the shortest possible project duration",
+      "The path with the highest cost"
+    ],
+    "answer": 2,
+    "explanation": "The critical path is the longest sequence of dependent activities; it determines the earliest possible completion date and typically has zero total float.",
+    "knowledgeArea": "Schedule",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "A deadline has been moved up and no additional budget is available. The project manager reschedules two sequential activities to be performed in parallel. This technique is called:",
+    "options": [
+      "Crashing",
+      "Fast tracking",
+      "Resource smoothing",
+      "Rolling wave planning"
+    ],
+    "answer": 1,
+    "explanation": "Fast tracking performs activities in parallel that were originally planned in sequence. It costs nothing extra but increases risk of rework. Crashing adds resources and cost.",
+    "knowledgeArea": "Schedule",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Total float for an activity is calculated as:",
+    "options": [
+      "Late start minus early start",
+      "Early finish minus early start",
+      "Duration minus lag",
+      "Late finish minus late start"
+    ],
+    "answer": 0,
+    "explanation": "Total float = LS − ES (or equivalently LF − EF): how long an activity can be delayed without delaying the project finish date.",
+    "knowledgeArea": "Schedule",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "In the precedence diagramming method (PDM), which logical relationship is most commonly used?",
+    "options": [
+      "Start-to-start",
+      "Finish-to-finish",
+      "Finish-to-start",
+      "Start-to-finish"
+    ],
+    "answer": 2,
+    "explanation": "Finish-to-start (the successor cannot start until the predecessor finishes) is by far the most commonly used relationship.",
+    "knowledgeArea": "Schedule",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Adding more resources to critical path activities in order to shorten the schedule, usually at increased cost, is known as:",
+    "options": [
+      "Fast tracking",
+      "Resource leveling",
+      "Crashing",
+      "Schedule smoothing"
+    ],
+    "answer": 2,
+    "explanation": "Crashing shortens schedule duration for the least incremental cost by adding resources — overtime, extra staff — to critical path activities.",
+    "knowledgeArea": "Schedule",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "What is the duration of a milestone?",
+    "options": [
+      "One day",
+      "Zero",
+      "The same as its longest predecessor",
+      "Whatever the sponsor assigns"
+    ],
+    "answer": 1,
+    "explanation": "Milestones represent significant points or events; they have zero duration because they represent a moment in time, not work.",
+    "knowledgeArea": "Schedule",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "A project has PV = $100,000, EV = $80,000, and AC = $90,000. What is the status of the project?",
+    "options": [
+      "Ahead of schedule and under budget",
+      "Behind schedule and over budget",
+      "Ahead of schedule and over budget",
+      "Behind schedule and under budget"
+    ],
+    "answer": 1,
+    "explanation": "SPI = EV/PV = 0.80 (behind schedule). CPI = EV/AC = 0.89 (over budget). Both indices below 1.0 mean trouble on both fronts.",
+    "knowledgeArea": "Cost",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "The cost performance index (CPI) is calculated as:",
+    "options": [
+      "EV divided by PV",
+      "AC divided by EV",
+      "EV divided by AC",
+      "EV minus AC"
+    ],
+    "answer": 2,
+    "explanation": "CPI = EV / AC. A value below 1.0 means the project is getting less value than it is spending — over budget.",
+    "knowledgeArea": "Cost",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "If current cost variances are considered typical and expected to continue, the estimate at completion (EAC) is calculated as:",
+    "options": [
+      "AC plus remaining budget",
+      "BAC divided by CPI",
+      "BAC minus EV",
+      "AC plus BAC"
+    ],
+    "answer": 1,
+    "explanation": "When current performance is expected to continue, EAC = BAC / CPI. If the variance was atypical, use EAC = AC + (BAC − EV).",
+    "knowledgeArea": "Cost",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Money already spent on a struggling project should NOT influence the decision about whether to continue it. Such spending is called:",
+    "options": [
+      "Opportunity cost",
+      "Sunk cost",
+      "Variable cost",
+      "Indirect cost"
+    ],
+    "answer": 1,
+    "explanation": "Sunk costs are already spent and unrecoverable; rational decisions about the future should ignore them.",
+    "knowledgeArea": "Cost",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "The project budget equals the cost baseline plus:",
+    "options": [
+      "Contingency reserves",
+      "Management reserves",
+      "The profit margin",
+      "Indirect costs"
+    ],
+    "answer": 1,
+    "explanation": "Cost baseline already includes contingency reserves. Adding management reserves (for unknown-unknowns) gives the total project budget.",
+    "knowledgeArea": "Cost",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "The to-complete performance index (TCPI) based on the BAC is calculated as:",
+    "options": [
+      "(BAC − EV) / (BAC − AC)",
+      "(BAC − AC) / (BAC − EV)",
+      "EV / AC",
+      "(BAC − PV) / (BAC − EV)"
+    ],
+    "answer": 0,
+    "explanation": "TCPI = work remaining / funds remaining = (BAC − EV) / (BAC − AC): the cost efficiency needed on remaining work to hit the budget.",
+    "knowledgeArea": "Cost",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Which tool ranks the causes of defects by frequency so the team can focus on the vital few sources of most problems?",
+    "options": [
+      "Scatter diagram",
+      "Control chart",
+      "Pareto diagram",
+      "Flowchart"
+    ],
+    "answer": 2,
+    "explanation": "A Pareto diagram is a histogram ordered by frequency, based on the 80/20 rule: most defects come from a small number of causes.",
+    "knowledgeArea": "Quality",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "The team finds a defect in a deliverable and reworks it before it is delivered to the customer. This rework is classified as which cost of quality?",
+    "options": [
+      "Prevention cost",
+      "Appraisal cost",
+      "Internal failure cost",
+      "External failure cost"
+    ],
+    "answer": 2,
+    "explanation": "Failures found before delivery to the customer are internal failure costs. Found by the customer, they become external failure costs.",
+    "knowledgeArea": "Quality",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "On a control chart, seven consecutive data points fall on one side of the mean, all within control limits. What should the project manager conclude?",
+    "options": [
+      "The process is in control; no action needed",
+      "The process should be investigated for a non-random cause",
+      "The control limits are set too wide",
+      "The specification limits have been exceeded"
+    ],
+    "answer": 1,
+    "explanation": "The rule of seven: seven consecutive points on one side of the mean indicate the process may be out of control due to an assignable cause, even within limits.",
+    "knowledgeArea": "Quality",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Which statement about quality and grade is correct?",
+    "options": [
+      "Low quality and low grade are both always unacceptable",
+      "Low grade may be acceptable, but low quality never is",
+      "Low quality may be acceptable, but low grade never is",
+      "Quality and grade are the same concept"
+    ],
+    "answer": 1,
+    "explanation": "Grade is a category of features (a basic product can be fine). Quality is the degree to which requirements are fulfilled — low quality is always a problem.",
+    "knowledgeArea": "Quality",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Quality audits, used to confirm the project is following organizational and project policies and processes, are a tool of which process?",
+    "options": [
+      "Control Quality",
+      "Manage Quality",
+      "Plan Quality Management",
+      "Validate Scope"
+    ],
+    "answer": 1,
+    "explanation": "Manage Quality (quality assurance) uses audits to verify compliance with quality processes. Control Quality inspects deliverables themselves.",
+    "knowledgeArea": "Quality",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "Which diagram helps the team identify the root causes of a defect by tracing effects back through categories of possible causes?",
+    "options": [
+      "Ishikawa (fishbone) diagram",
+      "Pareto diagram",
+      "Histogram",
+      "Run chart"
+    ],
+    "answer": 0,
+    "explanation": "The Ishikawa, fishbone, or cause-and-effect diagram organizes potential causes into branches to help identify the true root cause.",
+    "knowledgeArea": "Quality",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Team members are openly competing, pushing back on each other's ideas, and challenging the project manager's approach. Per the Tuckman ladder, which stage is the team in?",
+    "options": [
+      "Forming",
+      "Storming",
+      "Norming",
+      "Performing"
+    ],
+    "answer": 1,
+    "explanation": "Storming is the conflict stage where members assert positions and compete. If managed well, the team moves on to norming and performing.",
+    "knowledgeArea": "Resource",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "Which conflict resolution technique typically produces the most lasting, win-win outcome?",
+    "options": [
+      "Smoothing / accommodating",
+      "Forcing / directing",
+      "Collaborating / problem solving",
+      "Withdrawing / avoiding"
+    ],
+    "answer": 2,
+    "explanation": "Collaborating incorporates multiple viewpoints to reach consensus and commitment — the most durable resolution. Forcing and smoothing tend to resurface later.",
+    "knowledgeArea": "Resource",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "In a RACI chart, how many people should be assigned as Accountable for a single activity?",
+    "options": [
+      "As many as needed",
+      "Exactly one",
+      "At least two for redundancy",
+      "One per department involved"
+    ],
+    "answer": 1,
+    "explanation": "Each activity should have exactly one Accountable person to avoid confusion about ownership. Many can be Responsible, Consulted, or Informed.",
+    "knowledgeArea": "Resource",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Which technique adjusts activity start and finish dates to balance demand for resources against supply, and can change the critical path?",
+    "options": [
+      "Resource smoothing",
+      "Resource leveling",
+      "Fast tracking",
+      "Schedule crashing"
+    ],
+    "answer": 1,
+    "explanation": "Resource leveling resolves over-allocation by shifting activities, often extending the schedule and changing the critical path. Smoothing works only within existing float.",
+    "knowledgeArea": "Resource",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "According to Herzberg's theory, salary, job security, and working conditions are:",
+    "options": [
+      "Motivating agents that drive performance",
+      "Hygiene factors that prevent dissatisfaction but do not motivate",
+      "Self-actualization needs",
+      "Theory X assumptions"
+    ],
+    "answer": 1,
+    "explanation": "Hygiene factors cause dissatisfaction if absent but do not motivate by themselves. Motivators are achievement, recognition, growth, and the work itself.",
+    "knowledgeArea": "Resource",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "A leadership style in which the project manager focuses on understanding team members' needs, removing impediments, and enabling their growth is called:",
+    "options": [
+      "Transactional leadership",
+      "Laissez-faire leadership",
+      "Servant leadership",
+      "Autocratic leadership"
+    ],
+    "answer": 2,
+    "explanation": "Servant leaders put the team first — coaching, clearing blockers, and creating conditions for the team to perform. It is the default style in agile environments.",
+    "knowledgeArea": "Resource",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "A project team grows from 6 to 10 people, including the project manager. How many communication channels exist now?",
+    "options": [
+      "10",
+      "45",
+      "90",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "Channels = n(n−1)/2 = 10 × 9 / 2 = 45. Adding people grows communication complexity rapidly.",
+    "knowledgeArea": "Communications",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Emailing the weekly status report to a stakeholder distribution list is an example of which communication method?",
+    "options": [
+      "Interactive communication",
+      "Push communication",
+      "Pull communication",
+      "Informal communication"
+    ],
+    "answer": 1,
+    "explanation": "Push communication is sent to recipients without confirming understanding. Pull is self-service (intranet, repository); interactive is multidirectional (meetings, calls).",
+    "knowledgeArea": "Communications",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "A project manager needs to address a sensitive performance problem with a team member. What is the BEST way to communicate this?",
+    "options": [
+      "A detailed email documenting the issues",
+      "A face-to-face private conversation",
+      "A comment during the daily standup",
+      "A formal memo copied to the sponsor"
+    ],
+    "answer": 1,
+    "explanation": "Sensitive or ambiguous topics call for interactive, face-to-face communication — private, immediate feedback, and non-verbal cues.",
+    "knowledgeArea": "Communications",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "In the basic communication model, anything that interferes with the transmission or understanding of a message is called:",
+    "options": [
+      "Feedback",
+      "Encoding",
+      "Noise",
+      "Medium"
+    ],
+    "answer": 2,
+    "explanation": "Noise is any interference — technical, language, cultural, or perceptual — that distorts the message between sender and receiver.",
+    "knowledgeArea": "Communications",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "Where would a team member find which stakeholder needs which report, in what format, and how often?",
+    "options": [
+      "The stakeholder register",
+      "The communications management plan",
+      "The resource management plan",
+      "The project charter"
+    ],
+    "answer": 1,
+    "explanation": "The communications management plan defines who needs what information, when, in what format, and who is responsible for providing it.",
+    "knowledgeArea": "Communications",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "A seller has deviated from the contract terms. Which form of communication should the project manager use to address this?",
+    "options": [
+      "Informal verbal",
+      "Formal verbal",
+      "Informal written",
+      "Formal written"
+    ],
+    "answer": 3,
+    "explanation": "Contract-related communications — changes, defaults, claims — must always be formal written to be legally effective and traceable.",
+    "knowledgeArea": "Communications",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "The risk register is first created as an output of which process?",
+    "options": [
+      "Plan Risk Management",
+      "Identify Risks",
+      "Perform Qualitative Risk Analysis",
+      "Plan Risk Responses"
+    ],
+    "answer": 1,
+    "explanation": "Identify Risks produces the initial risk register, which is then enriched by analysis and response planning throughout the project.",
+    "knowledgeArea": "Risk",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "A contract offers a large incentive fee for early delivery. The project manager assigns the most experienced team to make early delivery certain. Which positive-risk strategy is this?",
+    "options": [
+      "Share",
+      "Enhance",
+      "Exploit",
+      "Accept"
+    ],
+    "answer": 2,
+    "explanation": "Exploit eliminates uncertainty by making sure the opportunity happens. Enhance only increases its probability or impact.",
+    "knowledgeArea": "Risk",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Purchasing flood insurance for a construction site is an example of which risk response strategy?",
+    "options": [
+      "Avoid",
+      "Mitigate",
+      "Accept",
+      "Transfer"
+    ],
+    "answer": 3,
+    "explanation": "Transfer shifts the financial impact of a threat to a third party — insurance, warranties, performance bonds — usually for a premium.",
+    "knowledgeArea": "Risk",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Reserves set aside for identified risks that are accepted (\"known-unknowns\") are called:",
+    "options": [
+      "Management reserves",
+      "Contingency reserves",
+      "Padding",
+      "Sunk reserves"
+    ],
+    "answer": 1,
+    "explanation": "Contingency reserves cover identified, accepted risks and are part of the cost baseline. Management reserves cover unforeseen work (unknown-unknowns).",
+    "knowledgeArea": "Risk",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "A risk has a 40% probability of occurring and would cost $10,000 if it does. What is its expected monetary value (EMV)?",
+    "options": [
+      "−$10,000",
+      "−$4,000",
+      "−$6,000",
+      "−$400"
+    ],
+    "answer": 1,
+    "explanation": "EMV = probability × impact = 0.40 × (−$10,000) = −$4,000. Threats have negative EMV; opportunities positive.",
+    "knowledgeArea": "Risk",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "A risk that arises as a direct result of implementing a risk response is called a:",
+    "options": [
+      "Residual risk",
+      "Secondary risk",
+      "Trigger",
+      "Fallback risk"
+    ],
+    "answer": 1,
+    "explanation": "Secondary risks are new risks created by a response. Residual risks are what remains of the original risk after the response.",
+    "knowledgeArea": "Risk",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "Which contract type places the GREATEST cost risk on the seller?",
+    "options": [
+      "Cost plus fixed fee (CPFF)",
+      "Time and materials (T&M)",
+      "Firm fixed price (FFP)",
+      "Cost plus incentive fee (CPIF)"
+    ],
+    "answer": 2,
+    "explanation": "In a firm fixed price contract the seller must deliver at the agreed price regardless of actual costs, so the seller bears the cost risk.",
+    "knowledgeArea": "Procurement",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "The scope of work is not yet well defined and work must begin immediately, staffing external specialists at agreed hourly rates. Which contract type fits BEST?",
+    "options": [
+      "Firm fixed price",
+      "Time and materials",
+      "Fixed price with economic price adjustment",
+      "Cost plus award fee"
+    ],
+    "answer": 1,
+    "explanation": "Time and materials contracts suit rapid starts with undefined scope — a hybrid with unit rates fixed but total cost open.",
+    "knowledgeArea": "Procurement",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "What is the primary purpose of a bidder conference?",
+    "options": [
+      "To negotiate final pricing with the preferred seller",
+      "To ensure all prospective sellers have a clear, common understanding of the procurement",
+      "To shortlist sellers based on their questions",
+      "To award the contract publicly"
+    ],
+    "answer": 1,
+    "explanation": "Bidder conferences keep the playing field level: all prospective sellers hear the same requirements and the same answers to questions.",
+    "knowledgeArea": "Procurement",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "Deciding whether the team should develop a component internally or purchase it from an external vendor is called:",
+    "options": [
+      "Source selection analysis",
+      "Make-or-buy analysis",
+      "Bid evaluation",
+      "Vendor benchmarking"
+    ],
+    "answer": 1,
+    "explanation": "Make-or-buy analysis weighs costs, capacity, skills, IP, and risk to decide between in-house work and procurement.",
+    "knowledgeArea": "Procurement",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "The solution is complex and the buyer wants sellers to propose their approach as well as their price. Which procurement document should be used?",
+    "options": [
+      "Request for quotation (RFQ)",
+      "Invitation for bid (IFB)",
+      "Request for information (RFI)",
+      "Request for proposal (RFP)"
+    ],
+    "answer": 3,
+    "explanation": "An RFP requests a detailed proposal including methodology and approach. RFQ/IFB suit commodity purchases where price is the main factor.",
+    "knowledgeArea": "Procurement",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "The buyer and seller cannot agree on whether a requested change is included in the contract scope. How should this contested change be handled?",
+    "options": [
+      "Through claims administration per the contract's dispute resolution terms",
+      "By escalating to both companies' CEOs",
+      "By the buyer unilaterally deciding, since the buyer pays",
+      "By terminating the contract immediately"
+    ],
+    "answer": 0,
+    "explanation": "Contested changes are claims. They are documented and processed through the dispute resolution procedures defined in the contract, favoring negotiation or ADR.",
+    "knowledgeArea": "Procurement",
+    "processGroup": "Monitoring & Controlling"
+  },
+  {
+    "question": "The stakeholder register is first created during which process group?",
+    "options": [
+      "Planning",
+      "Initiating",
+      "Executing",
+      "Monitoring & Controlling"
+    ],
+    "answer": 1,
+    "explanation": "Identify Stakeholders is an Initiating process performed right after the charter — stakeholders must be known early and reassessed regularly.",
+    "knowledgeArea": "Stakeholder",
+    "processGroup": "Initiating"
+  },
+  {
+    "question": "Using a power/interest grid, how should stakeholders with HIGH power and HIGH interest be handled?",
+    "options": [
+      "Monitor with minimum effort",
+      "Keep informed",
+      "Keep satisfied",
+      "Manage closely"
+    ],
+    "answer": 3,
+    "explanation": "High power / high interest stakeholders are managed closely. High power / low interest: keep satisfied. Low power / high interest: keep informed.",
+    "knowledgeArea": "Stakeholder",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "Which tool compares each stakeholder's CURRENT engagement level (unaware, resistant, neutral, supportive, leading) with the level DESIRED for project success?",
+    "options": [
+      "The stakeholder engagement assessment matrix",
+      "The power/interest grid",
+      "The salience model",
+      "The RACI chart"
+    ],
+    "answer": 0,
+    "explanation": "The stakeholder engagement assessment matrix records current (C) and desired (D) engagement per stakeholder, revealing where engagement work is needed.",
+    "knowledgeArea": "Stakeholder",
+    "processGroup": "Planning"
+  },
+  {
+    "question": "When should stakeholder identification take place?",
+    "options": [
+      "Once, right after the charter is signed",
+      "During planning, when the scope is stable",
+      "As early as possible and repeatedly throughout the project",
+      "Only when conflicts arise"
+    ],
+    "answer": 2,
+    "explanation": "Stakeholders are identified as early as possible and re-identified throughout — new stakeholders appear as the project and its environment change.",
+    "knowledgeArea": "Stakeholder",
+    "processGroup": "Initiating"
+  },
+  {
+    "question": "An influential department head resists the project because she fears it will reduce her team's responsibilities. What should the project manager do FIRST?",
+    "options": [
+      "Escalate the resistance to the sponsor",
+      "Meet with her to understand her concerns and involve her in shaping the solution",
+      "Exclude her from communications to limit her influence",
+      "Proceed and let the results convince her"
+    ],
+    "answer": 1,
+    "explanation": "Engage resistant stakeholders directly: listen, understand root concerns, and involve them. Escalation comes only if direct engagement fails.",
+    "knowledgeArea": "Stakeholder",
+    "processGroup": "Executing"
+  },
+  {
+    "question": "The salience model classifies stakeholders based on which three attributes?",
+    "options": [
+      "Power, urgency, and legitimacy",
+      "Power, interest, and influence",
+      "Interest, impact, and authority",
+      "Proximity, power, and attitude"
+    ],
+    "answer": 0,
+    "explanation": "The salience model uses power (ability to impose will), urgency (need for immediate attention), and legitimacy (appropriateness of involvement).",
+    "knowledgeArea": "Stakeholder",
+    "processGroup": "Planning"
+  }
+]

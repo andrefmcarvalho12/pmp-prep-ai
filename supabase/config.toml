@@ -1,0 +1,22 @@
+# Supabase CLI project config.
+# After `supabase link --project-ref <ref>`, deploy with:
+#   supabase db push
+#   supabase functions deploy create-checkout-session create-portal-session stripe-webhook
+
+project_id = "pmp-prep-ai"
+
+[auth]
+# Anonymous sign-ins power the instant free test (enable in dashboard too:
+# Authentication → Providers → Anonymous).
+enable_anonymous_sign_ins = true
+
+[functions.create-checkout-session]
+verify_jwt = true
+
+[functions.create-portal-session]
+verify_jwt = true
+
+# Stripe calls this endpoint — no Supabase JWT. Authenticity is enforced by
+# Stripe webhook signature verification inside the function.
+[functions.stripe-webhook]
+verify_jwt = false
