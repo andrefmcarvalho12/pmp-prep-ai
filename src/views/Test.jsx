@@ -144,7 +144,7 @@ export default function Test({ questions, size, onFinish, showToast }) {
             </div>
 
             {revealed && (
-              <div className="explanation">
+              <div className={"explanation" + (selected === q.answer ? " correct" : " incorrect")}>
                 <b>Correct answer: {q.options[q.answer]}</b>
                 {q.explanation && (
                   <>
