@@ -595,8 +595,41 @@ button { font-family: inherit; }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 /* ---------- Responsive ---------- */
+.mobile-controls { display: none; align-items: center; gap: 6px; }
+.nav-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 42px; height: 42px; border-radius: 10px;
+  background: none; border: 1px solid var(--border); color: var(--text);
+  cursor: pointer; transition: border-color .15s, background .15s;
+}
+.nav-toggle:hover { border-color: var(--accent); }
+.nav-toggle:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+.site-header .mobile-menu { display: none; }
+
 @media (max-width: 680px) {
-  .site-header .nav-link { display: none; }
+  .site-header .desktop-nav { display: none; }
+  .mobile-controls { display: flex; }
+  .site-header .mobile-menu {
+    display: flex; flex-direction: column; align-items: stretch; gap: 2px;
+    width: min(1024px, 92%); margin: 0 auto;
+    padding: 6px 0 16px;
+    animation: fadeUp .2s ease;
+  }
+  .mobile-link {
+    width: 100%; text-align: left; background: none; border: none; cursor: pointer;
+    color: var(--text); font-family: inherit;
+    font-size: 16px; font-weight: 500; padding: 13px 12px; border-radius: 10px;
+    transition: color .15s, background .15s;
+  }
+  .mobile-link:hover { background: color-mix(in srgb, var(--text) 6%, transparent); }
+  .mobile-link:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+  .mobile-link.active { color: var(--accent-ink); background: var(--accent-soft); }
+  .mobile-menu-sep { height: 1px; background: var(--border); margin: 8px 4px; }
+  .mobile-menu-email {
+    font-size: 13px; color: var(--text-2); padding: 4px 12px 6px;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .mobile-cta { margin-top: 8px; width: 100%; }
   .hero { padding-top: 56px; }
   .plan { padding: 18px 16px 14px; }
   .plan-row .lab { flex-basis: 96px; font-size: 13px; }
