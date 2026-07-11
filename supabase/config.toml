@@ -12,6 +12,8 @@ project_id = "pmp-prep-ai"
 # origin the app calls signInWithOAuth from (prod + local dev).
 site_url = "https://andrefmcarvalho12.github.io/pmp-prep-ai/"
 additional_redirect_urls = [
+  "https://pmp-prep-ai.vercel.app",
+  "https://pmp-prep-ai.vercel.app/",
   "https://andrefmcarvalho12.github.io/pmp-prep-ai/",
   "http://localhost:5173",
   "http://localhost:5173/"

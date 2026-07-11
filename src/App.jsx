@@ -27,6 +27,7 @@ export default function App() {
     user,
     isAnonymous,
     loading: authLoading,
+    recovery,
     ensureAnonymousSession,
     refreshEntitlement
   } = useAuth();
@@ -190,6 +191,15 @@ export default function App() {
     setView("auth");
     window.scrollTo({ top: 0 });
   }, []);
+
+  // Arriving from a password-reset email: drop the user on the auth view,
+  // where Auth renders the "set a new password" form while recovery holds.
+  useEffect(() => {
+    if (recovery) {
+      setView("auth");
+      window.scrollTo({ top: 0 });
+    }
+  }, [recovery]);
 
   return (
     <>

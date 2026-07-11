@@ -15,6 +15,10 @@ export function AuthProvider({ children }) {
   const [isPremium, setIsPremium] = useState(false);
   const [subscription, setSubscription] = useState(null);
   const [loading, setLoading] = useState(!!supabase);
+  // True while the user is returning from a password-reset email: Supabase
+  // creates a temporary recovery session and fires PASSWORD_RECOVERY, and we
+  // hold in "set a new password" mode until updatePassword clears it.
+  const [recovery, setRecovery] = useState(false);
 
   const refreshEntitlement = useCallback(async () => {
     if (!supabase) return;
@@ -40,8 +44,9 @@ export function AuthProvider({ children }) {
       setSession(data.session);
       setLoading(false);
     });
-    const { data: sub } = supabase.auth.onAuthStateChange((_event, s) => {
+    const { data: sub } = supabase.auth.onAuthStateChange((event, s) => {
       setSession(s);
+      if (event === "PASSWORD_RECOVERY") setRecovery(true);
     });
     return () => sub.subscription.unsubscribe();
   }, []);
@@ -94,6 +99,24 @@ export function AuthProvider({ children }) {
     if (error) throw error;
   }, []);
 
+  // Emails a reset link back to the app; the return trip fires
+  // PASSWORD_RECOVERY (see onAuthStateChange) and lands in recovery mode.
+  const sendPasswordReset = useCallback(async (email) => {
+    if (!supabase) throw new Error("Backend not configured.");
+    const { error } = await supabase.auth.resetPasswordForEmail(email, {
+      redirectTo: redirectTo()
+    });
+    if (error) throw error;
+  }, []);
+
+  // Sets the new password using the recovery session, then leaves recovery mode.
+  const updatePassword = useCallback(async (password) => {
+    if (!supabase) throw new Error("Backend not configured.");
+    const { error } = await supabase.auth.updateUser({ password });
+    if (error) throw error;
+    setRecovery(false);
+  }, []);
+
   // linking=true → attach Google to the current anonymous user (same uid);
   // otherwise a normal OAuth sign-in. Both leave the page (redirect).
   const signInWithGoogle = useCallback(async ({ linking = false } = {}) => {
@@ -120,10 +143,13 @@ export function AuthProvider({ children }) {
     isPremium,
     subscription,
     loading,
+    recovery,
     ensureAnonymousSession,
     signUpWithEmail,
     signInWithEmail,
     signInWithGoogle,
+    sendPasswordReset,
+    updatePassword,
     signOut,
     refreshEntitlement
   };
