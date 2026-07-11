@@ -127,11 +127,14 @@ export default function Results({ records, navigate, showToast }) {
   // Gate: backend on + (no user or still anonymous) + not unlocked this render.
   const gated = enabled && !unlocked && (!user || isAnonymous);
 
+  // A selection is always made before revealing (Test.jsx locks options on
+  // reveal), so a picked answer scores normally; "Answer viewed" only marks
+  // questions where the user revealed without ever picking.
   const tagFor = (r) => {
-    if (r.revealed) return <span className="tag seen">Answer viewed</span>;
-    if (r.selected === null) return <span className="tag skip">Skipped</span>;
     if (r.correct) return <span className="tag ok">Correct</span>;
-    return <span className="tag bad">Incorrect</span>;
+    if (r.selected !== null) return <span className="tag bad">Incorrect</span>;
+    if (r.revealed) return <span className="tag seen">Answer viewed</span>;
+    return <span className="tag skip">Skipped</span>;
   };
 
   if (gated) {
@@ -161,7 +164,7 @@ export default function Results({ records, navigate, showToast }) {
         <div className="card results">
           <h2>Your Results</h2>
           <p className="score-line">
-            You answered {correct} of {total} questions correctly (excluding revealed answers).
+            You answered {correct} of {total} questions correctly.
           </p>
           <div className={"score-big " + grade}>{pct}%</div>
           <p className="verdict">{verdict}</p>
