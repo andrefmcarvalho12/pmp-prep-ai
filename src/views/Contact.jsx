@@ -9,7 +9,7 @@ export default function Contact() {
             prep tool better.
           </p>
           <p>
-            <b>Email:</b> <a href="mailto:andre.carvalho@dswiss.com">andre.carvalho@dswiss.com</a>
+            <b>Email:</b> <a href="mailto:support@pmp-prep.com">support@pmp-prep.com</a>
           </p>
         </div>
       </div>
