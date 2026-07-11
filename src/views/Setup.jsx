@@ -66,7 +66,7 @@ export default function Setup({ startTest, navigate, goAuth }) {
             <div className="upgrade-row">
               <p className="bank-info">
                 Premium unlocks the full question bank, all three exam modes, and your results
-                history. 7-day free trial.
+                history. 5-day free trial.
               </p>
               <button className="btn" onClick={() => navigate("pricing")}>
                 Upgrade to Premium

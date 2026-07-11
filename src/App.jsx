@@ -87,10 +87,10 @@ export default function App() {
     checkoutHandled.current = true;
     window.history.replaceState({}, "", window.location.pathname);
     if (checkout === "success") {
-      showToast("Premium activated — your 7-day free trial has started.");
+      showToast("Premium activated. Your 5-day free trial has started.");
       refreshEntitlement().then(() => setView("account"));
     } else {
-      showToast("Checkout canceled — no charge was made.");
+      showToast("Checkout canceled. No charge was made.");
       setView("pricing");
     }
   }, [showToast, refreshEntitlement]);

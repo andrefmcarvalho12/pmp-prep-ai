@@ -7,13 +7,13 @@ const PLANS = [
     id: "monthly",
     name: "Monthly",
     cadence: "per month",
-    note: "Flexible — cancel anytime."
+    note: "Flexible, cancel anytime."
   },
   {
     id: "annual",
     name: "Annual",
     cadence: "per year",
-    note: "Best value — two months free vs monthly.",
+    note: "Best value. Two months free compared to monthly.",
     highlight: true
   }
 ];
@@ -23,7 +23,7 @@ const PERKS = [
   "All exam modes: 30, 60, and the full 180-question simulation",
   "Results history and progress tracking",
   "Explanations on every question",
-  "7-day free trial — cancel before it ends, pay nothing"
+  "5-day free trial. Cancel before it ends and pay nothing."
 ];
 
 export default function Pricing({ navigate, goAuth, showToast }) {
@@ -33,7 +33,7 @@ export default function Pricing({ navigate, goAuth, showToast }) {
 
   const choose = async (planId) => {
     if (!enabled) {
-      showToast("Backend not configured — running in offline practice mode.");
+      showToast("Backend not configured, running in offline practice mode.");
       return;
     }
     if (!signedIn) {
@@ -62,12 +62,12 @@ export default function Pricing({ navigate, goAuth, showToast }) {
           <p className="sub">
             The free practice covers {""}
             one question per knowledge area. Premium opens the full bank and the real
-            exam experience — starting with a 7-day free trial.
+            exam experience, starting with a 5-day free trial.
           </p>
 
           {isPremium ? (
             <div className="upgrade-row">
-              <p className="bank-info">You're Premium — everything is unlocked.</p>
+              <p className="bank-info">You're Premium. Everything is unlocked.</p>
               <button className="btn" onClick={() => navigate("setup")}>
                 Start a test
               </button>
@@ -92,7 +92,7 @@ export default function Pricing({ navigate, goAuth, showToast }) {
                       disabled={busy !== null}
                       onClick={() => choose(p.id)}
                     >
-                      {busy === p.id ? "Opening checkout…" : "Start 7-day free trial"}
+                      {busy === p.id ? "Opening checkout…" : "Start 5-day free trial"}
                     </button>
                   </div>
                 ))}
@@ -103,8 +103,8 @@ export default function Pricing({ navigate, goAuth, showToast }) {
                 ))}
               </ul>
               <p className="bank-info">
-                Card required to start the trial. Cancel anytime from your account — canceling
-                during the trial means you pay nothing.
+                Card required to start the trial. Cancel anytime from your account, and
+                canceling during the trial means you pay nothing.
               </p>
             </>
           )}

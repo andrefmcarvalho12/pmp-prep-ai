@@ -44,7 +44,7 @@ Deno.serve(async (req) => {
       customer,
       line_items: [{ price: priceId, quantity: 1 }],
       subscription_data: {
-        trial_period_days: 7,
+        trial_period_days: 5,
         metadata: { supabase_uid: user.id }
       },
       // Card required up front per product decision (trial converts unless canceled).
